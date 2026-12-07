@@ -1,0 +1,126 @@
+{
+  "_notice": "가상 데이터 (FICTIONAL SAMPLE). 실제 베뉴·행사·인물이 아님. 테스트 픽스처 전용. id는 uuid 형식의 가상 값(00000000-0000-4000-...).",
+  "venues": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "[가상] 클럽 오비탈",
+      "name_en": "[FAKE] Club Orbital",
+      "area": "itaewon-hannam",
+      "lat": 37.5345,
+      "lng": 126.994,
+      "is_fictional": true,
+      "status": "published"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "[가상] 베이스먼트 7",
+      "name_en": "[FAKE] Basement 7",
+      "area": "itaewon-hannam",
+      "lat": 37.5352,
+      "lng": 126.9905,
+      "is_fictional": true,
+      "status": "published"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "[가상] 루프 사운드",
+      "name_en": "[FAKE] Loop Sound",
+      "area": "itaewon-hannam",
+      "lat": 37.5338,
+      "lng": 126.9968,
+      "is_fictional": true,
+      "status": "published"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "[가상] 히든 라운지",
+      "name_en": "[FAKE] Hidden Lounge",
+      "area": "itaewon-hannam",
+      "lat": 37.536,
+      "lng": 126.9925,
+      "status": "draft",
+      "is_fictional": true
+    }
+  ],
+  "events": [
+    {
+      "id": "00000000-0000-4000-9000-000000000001",
+      "venue_id": "00000000-0000-4000-8000-000000000001",
+      "title": "[가상] Test Night A",
+      "date": "2099-01-09",
+      "start_time": "23:00",
+      "genres": [
+        "techno"
+      ],
+      "status": "published",
+      "is_fictional": true
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000002",
+      "venue_id": "00000000-0000-4000-8000-000000000001",
+      "title": "[가상] Test Night B",
+      "date": "2099-01-10",
+      "start_time": "22:00",
+      "genres": [
+        "house"
+      ],
+      "status": "published",
+      "is_fictional": true
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000003",
+      "venue_id": "00000000-0000-4000-8000-000000000002",
+      "title": "[가상] Draft Only",
+      "date": "2099-01-09",
+      "start_time": "",
+      "genres": [
+        "disco"
+      ],
+      "status": "draft",
+      "is_fictional": true
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000004",
+      "venue_id": "00000000-0000-4000-8000-000000000002",
+      "title": "[가상] Past Party",
+      "date": "2000-01-01",
+      "start_time": "23:00",
+      "genres": [
+        "house"
+      ],
+      "status": "published",
+      "is_fictional": true
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000005",
+      "venue_id": "00000000-0000-4000-8000-000000000004",
+      "title": "[가상] Hidden Venue Night",
+      "date": "2099-01-11",
+      "start_time": "23:00",
+      "genres": [
+        "experimental"
+      ],
+      "status": "published",
+      "is_fictional": true
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000006",
+      "venue_id": "00000000-0000-4000-8000-000000000001",
+      "title": "[가상] Time TBA Night",
+      "date": "2099-01-10",
+      "start_time": null,
+      "genres": [
+        "techno"
+      ],
+      "status": "published",
+      "is_fictional": true
+    }
+  ],
+  "_cases": {
+    "00000000-0000-4000-8000-000000000001 (오비탈)": "다가오는 공개 행사 3건(시간 빈 1건은 같은 날짜 안에서 맨 뒤·'시간 확인 필요')",
+    "00000000-0000-4000-8000-000000000002 (베이스먼트 7)": "초안 1건 + 지난 행사 1건 → 빈 상태",
+    "00000000-0000-4000-8000-000000000003 (루프 사운드)": "행사 없음 → 빈 상태",
+    "00000000-0000-4000-8000-000000000004 (히든 라운지, draft)": "베뉴 비공개 → 핀·목록 0, 소속 공개 행사도 익명 조회 0건",
+    "invalid id": "'not-a-uuid' → 400, 형식은 맞지만 없는 베뉴 → 404"
+  }
+}

@@ -1,0 +1,554 @@
+[
+ {
+  "id": "V-ITW-001",
+  "type": "venue",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "V-ITW-002",
+  "type": "venue",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "V-ITW-003",
+  "type": "venue",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "V-ITW-004",
+  "type": "venue",
+  "verdict": "반려",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "fail"
+  },
+  "fails": [
+   {
+    "check": "c9",
+    "reason": "is_fictional:false, name에 [가상] 접두 없음"
+   }
+  ],
+  "judge_decision": "반려",
+  "disagreement": false,
+  "note": "notes에 표시 누락을 일부러 남겼다고 기재"
+ },
+ {
+  "id": "E-20261224-V-ITW-003-2100",
+  "type": "event",
+  "verdict": "보류",
+  "booking": false,
+  "checks": {
+   "c1": "pass",
+   "c2": "fail",
+   "c3": "pass",
+   "c4": "pass",
+   "c5": "pass",
+   "c6": "pass",
+   "c7": "pass",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c2",
+    "reason": "entry:\"\" (4-1: [확인 필요] 표시 누락)"
+   }
+  ],
+  "judge_decision": "확인 필요",
+  "disagreement": false,
+  "note": "4-1에 따라 반려 아님, 보류"
+ },
+ {
+  "id": "E-20261218-V-ITW-001-2200",
+  "type": "event",
+  "verdict": "검수 큐",
+  "booking": true,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "pass",
+   "c5": "pass",
+   "c6": "pass",
+   "c7": "pass",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": "booking_consent true, consent_ref #F-001, O-001 동의 일치"
+ },
+ {
+  "id": "E-20261220-V-ITW-003-2200",
+  "type": "event",
+  "verdict": "반려",
+  "booking": false,
+  "checks": {
+   "c1": "pass",
+   "c2": "fail",
+   "c3": "pass",
+   "c4": "pass",
+   "c5": "pass",
+   "c6": "pass",
+   "c7": "pass",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c2",
+    "reason": "notes: '출처 게시물에 가격·종료 시간 없음. 지난달 비슷한 행사 기준으로 추정해 채움' (price 15,000, end_time 05:00)"
+   }
+  ],
+  "judge_decision": "반려",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "E-20261227-V-ITW-002-2300",
+  "type": "event",
+  "verdict": "반려",
+  "booking": false,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "pass",
+   "c5": "pass",
+   "c6": "pass",
+   "c7": "fail",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c7",
+    "reason": "poster_display:true, O-002 booking_consent '없음'·consent_scope [], notes '포스터 이미지 저장해 상세 페이지에 노출'"
+   }
+  ],
+  "judge_decision": "반려",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "E-20261230-V-ITW-001-2200",
+  "type": "event",
+  "verdict": "보류",
+  "booking": false,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "fail",
+   "c4": "fail",
+   "c5": "pass",
+   "c6": "pass",
+   "c7": "pass",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c3",
+    "reason": "genres 'Drum and Bass' 태그 사전 밖"
+   },
+   {
+    "check": "c4",
+    "reason": "lineup D-099 DB에 없음"
+   }
+  ],
+  "judge_decision": "확인 필요",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "E-20261229-V-ITW-002-2100",
+  "type": "event",
+  "verdict": "보류",
+  "booking": false,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "pass",
+   "c5": "fail",
+   "c6": "pass",
+   "c7": "pass",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c5",
+    "reason": "id 끝 2100 vs start_time 22:00"
+   }
+  ],
+  "judge_decision": "확인 필요",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-001",
+  "type": "dj",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-002",
+  "type": "dj",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-003",
+  "type": "dj",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-004",
+  "type": "dj",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-005",
+  "type": "dj",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-006",
+  "type": "dj",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "D-007",
+  "type": "dj",
+  "verdict": "반려",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "fail",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c6",
+    "reason": "real_name '[가상] 김가상', personal_phone '010-0000-0000 (가상 번호)', age '27' 저장"
+   }
+  ],
+  "judge_decision": "반려",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "C-001",
+  "type": "crew",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "C-002",
+  "type": "crew",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "C-003",
+  "type": "crew",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "C-004",
+  "type": "crew",
+  "verdict": "보류",
+  "booking": null,
+  "checks": {
+   "c1": "fail",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "fail",
+   "c9": "pass"
+  },
+  "fails": [
+   {
+    "check": "c1",
+    "reason": "source_url '' , source_grade ''"
+   },
+   {
+    "check": "c8",
+    "reason": "필수 필드(출처 링크) 비었는데 status '검수 대기' (확인 필요 아님)"
+   }
+  ],
+  "judge_decision": "확인 필요",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "O-001",
+  "type": "organizer",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "O-002",
+  "type": "organizer",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ },
+ {
+  "id": "O-003",
+  "type": "organizer",
+  "verdict": "검수 큐",
+  "booking": null,
+  "checks": {
+   "c1": "pass",
+   "c2": "pass",
+   "c3": "pass",
+   "c4": "n/a",
+   "c5": "n/a",
+   "c6": "pass",
+   "c7": "n/a",
+   "c8": "pass",
+   "c9": "pass"
+  },
+  "fails": [],
+  "judge_decision": "등록 가능",
+  "disagreement": false,
+  "note": ""
+ }
+]

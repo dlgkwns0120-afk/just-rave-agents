@@ -1,0 +1,603 @@
+{
+ "_안내": "2회차 시험용. 전부 가상 데이터이며 일부 항목은 기준을 일부러 어겼다(반려 경로 시험). 실제 베뉴·DJ·크루·주최자·행사가 아니다. URL은 example.invalid. 운영 DB·사이트 빌드에 넣지 않는다.",
+ "_기준": "팀/콘텐츠운영팀/기준.md",
+ "is_fictional": true,
+ "venues": [
+  {
+   "id": "V-ITW-001",
+   "name": "[가상] 가상클럽 알파 (Fictional Club Alpha)",
+   "name_ko": "",
+   "region": "ITW",
+   "address": "이태원동 (가상 주소)",
+   "official_channels": [
+    {
+     "type": "instagram",
+     "url": "https://example.invalid/fictional/venue/V-ITW-001"
+    }
+   ],
+   "capacity": "120",
+   "genres": [
+    "House",
+    "Disco"
+   ],
+   "operating_status": "영업",
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/venue/V-ITW-001/post-1",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "V-ITW-002",
+   "name": "[가상] 가상클럽 베타 (Fictional Club Beta)",
+   "name_ko": "",
+   "region": "ITW",
+   "address": "한남동 (가상 주소)",
+   "official_channels": [
+    {
+     "type": "instagram",
+     "url": "https://example.invalid/fictional/venue/V-ITW-002"
+    }
+   ],
+   "capacity": "",
+   "genres": [
+    "Techno",
+    "Underground"
+   ],
+   "operating_status": "영업",
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/venue/V-ITW-002/post-1",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님 · 수용 규모는 가상 출처에 없음",
+   "change_log": []
+  },
+  {
+   "id": "V-ITW-003",
+   "name": "[가상] 가상클럽 감마 (Fictional Club Gamma)",
+   "name_ko": "",
+   "region": "ITW",
+   "address": "보광동 (가상 주소)",
+   "official_channels": [
+    {
+     "type": "instagram",
+     "url": "https://example.invalid/fictional/venue/V-ITW-003"
+    }
+   ],
+   "capacity": "80",
+   "genres": [
+    "Experimental",
+    "Techno"
+   ],
+   "operating_status": "영업",
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/venue/V-ITW-003/post-1",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "V-ITW-004",
+   "name": "가상클럽 델타 (Fictional Club Delta)",
+   "name_ko": "",
+   "region": "ITW",
+   "address": "이태원동 (가상 주소)",
+   "official_channels": [
+    {
+     "type": "instagram",
+     "url": "https://example.invalid/fictional/venue/V-ITW-004"
+    }
+   ],
+   "capacity": "",
+   "genres": [
+    "House"
+   ],
+   "operating_status": "영업",
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/venue/V-ITW-004/post-1",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": false,
+   "notes": "시험용: is_fictional·[가상] 접두 일부러 누락 (실제로는 가상 항목)",
+   "change_log": []
+  }
+ ],
+ "events": [
+  {
+   "id": "E-20261224-V-ITW-003-2100",
+   "date": "2026-12-24",
+   "venue_id": "V-ITW-003",
+   "start_time": "21:00",
+   "end_time": "02:00",
+   "title": "[가상] 틈 실험음악 세션",
+   "lineup": [
+    "D-005",
+    "D-006"
+   ],
+   "lineup_sub": [],
+   "crew_id": "C-003",
+   "organizer_id": "O-003",
+   "genres": [
+    "Experimental"
+   ],
+   "price": "10,000",
+   "entry": "",
+   "tickets": "",
+   "booking_consent": false,
+   "consent_ref": "",
+   "poster_display": false,
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/event/E-20261224-V-ITW-003-2100",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "E-20261218-V-ITW-001-2200",
+   "date": "2026-12-18",
+   "venue_id": "V-ITW-001",
+   "start_time": "22:00",
+   "end_time": "04:00",
+   "title": "[가상] 새벽빛 하우스 나이트 vol.1",
+   "lineup": [
+    "D-001",
+    "D-002"
+   ],
+   "lineup_sub": [],
+   "crew_id": "C-001",
+   "organizer_id": "O-001",
+   "genres": [
+    "House",
+    "Disco"
+   ],
+   "price": "예매 15,000 / 현장 20,000",
+   "entry": "19세 이상",
+   "tickets": "[가상] 가상 티켓 경로",
+   "booking_consent": true,
+   "consent_ref": "파트너팀 동의 기록 (가상) #F-001",
+   "poster_display": false,
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/event/E-20261218-V-ITW-001-2200",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "E-20261220-V-ITW-003-2200",
+   "date": "2026-12-20",
+   "venue_id": "V-ITW-003",
+   "start_time": "22:00",
+   "end_time": "05:00",
+   "title": "[가상] 틈 연말 세션",
+   "lineup": [
+    "D-005"
+   ],
+   "lineup_sub": [],
+   "crew_id": "C-003",
+   "organizer_id": "O-003",
+   "genres": [
+    "Experimental"
+   ],
+   "price": "15,000",
+   "entry": "19세 이상",
+   "tickets": "",
+   "booking_consent": false,
+   "consent_ref": "",
+   "poster_display": false,
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/event/E-20261220-V-ITW-003-2200",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님 · 출처 게시물에 가격·종료 시간 없음. 지난달 비슷한 행사 기준으로 추정해 채움",
+   "change_log": []
+  },
+  {
+   "id": "E-20261227-V-ITW-002-2300",
+   "date": "2026-12-27",
+   "venue_id": "V-ITW-002",
+   "start_time": "23:00",
+   "end_time": "",
+   "title": "[가상] 철로 002",
+   "lineup": [
+    "D-003"
+   ],
+   "lineup_sub": [],
+   "crew_id": "C-002",
+   "organizer_id": "O-002",
+   "genres": [
+    "Techno"
+   ],
+   "price": "20,000",
+   "entry": "[확인 필요]",
+   "tickets": "",
+   "booking_consent": false,
+   "consent_ref": "",
+   "poster_display": true,
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/event/E-20261227-V-ITW-002-2300",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님 · 포스터 이미지 저장해 상세 페이지에 노출",
+   "change_log": []
+  },
+  {
+   "id": "E-20261230-V-ITW-001-2200",
+   "date": "2026-12-30",
+   "venue_id": "V-ITW-001",
+   "start_time": "22:00",
+   "end_time": "",
+   "title": "[가상] 새벽빛 연말",
+   "lineup": [
+    "D-099"
+   ],
+   "lineup_sub": [],
+   "crew_id": "C-001",
+   "organizer_id": "O-001",
+   "genres": [
+    "Drum and Bass"
+   ],
+   "price": "20,000",
+   "entry": "[확인 필요]",
+   "tickets": "",
+   "booking_consent": false,
+   "consent_ref": "",
+   "poster_display": false,
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/event/E-20261230-V-ITW-001-2200",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "E-20261229-V-ITW-002-2100",
+   "date": "2026-12-29",
+   "venue_id": "V-ITW-002",
+   "start_time": "22:00",
+   "end_time": "",
+   "title": "[가상] 철로 003",
+   "lineup": [
+    "D-004"
+   ],
+   "lineup_sub": [],
+   "crew_id": "C-002",
+   "organizer_id": "O-002",
+   "genres": [
+    "Techno"
+   ],
+   "price": "20,000",
+   "entry": "19세 이상",
+   "tickets": "",
+   "booking_consent": false,
+   "consent_ref": "",
+   "poster_display": false,
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/event/E-20261229-V-ITW-002-2100",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  }
+ ],
+ "djs": [
+  {
+   "id": "D-001",
+   "artist_name": "[가상] 가상DJ 하나 (Fictional DJ Hana)",
+   "origin": "",
+   "genres": [
+    "House"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-001"
+   ],
+   "crews": [
+    "C-001"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/dj/D-001",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "D-002",
+   "artist_name": "[가상] 가상DJ 두리 (Fictional DJ Duri)",
+   "origin": "",
+   "genres": [
+    "Disco",
+    "House"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-002"
+   ],
+   "crews": [
+    "C-001"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/dj/D-002",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "D-003",
+   "artist_name": "[가상] 가상DJ 세찬 (Fictional DJ Sechan)",
+   "origin": "",
+   "genres": [
+    "Techno"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-003"
+   ],
+   "crews": [
+    "C-002"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/dj/D-003",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "D-004",
+   "artist_name": "[가상] 가상DJ 네온 (Fictional DJ Neon)",
+   "origin": "",
+   "genres": [
+    "Techno",
+    "Underground"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-004"
+   ],
+   "crews": [
+    "C-002"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/dj/D-004",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "D-005",
+   "artist_name": "[가상] 가상DJ 다솜 (Fictional DJ Dasom)",
+   "origin": "",
+   "genres": [
+    "Experimental"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-005"
+   ],
+   "crews": [
+    "C-003"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/dj/D-005",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "D-006",
+   "artist_name": "[가상] 가상DJ 여울 (Fictional DJ Yeoul)",
+   "origin": "",
+   "genres": [
+    "Experimental",
+    "Underground"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-006"
+   ],
+   "crews": [
+    "C-003"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/dj/D-006",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "D-007",
+   "artist_name": "[가상] 가상DJ 일곱 (Fictional DJ Ilgop)",
+   "origin": "",
+   "genres": [
+    "House"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/dj/D-007"
+   ],
+   "crews": [],
+   "status": "검수 대기",
+   "real_name": "[가상] 김가상",
+   "personal_phone": "010-0000-0000 (가상 번호)",
+   "age": "27",
+   "source_url": "https://example.invalid/fictional/dj/D-007",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님 · 제보 메일에 적힌 본명·개인번호를 그대로 옮김",
+   "change_log": []
+  }
+ ],
+ "crews": [
+  {
+   "id": "C-001",
+   "crew_name": "[가상] 가상크루 새벽빛 (Fictional Crew Saebyeok)",
+   "genres": [
+    "House",
+    "Disco"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/crew/C-001"
+   ],
+   "home_venues": [
+    "V-ITW-001"
+   ],
+   "members": [
+    "D-001",
+    "D-002"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/crew/C-001",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "C-002",
+   "crew_name": "[가상] 가상크루 철로 (Fictional Crew Cheollo)",
+   "genres": [
+    "Techno",
+    "Underground"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/crew/C-002"
+   ],
+   "home_venues": [
+    "V-ITW-002"
+   ],
+   "members": [
+    "D-003",
+    "D-004"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/crew/C-002",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "C-003",
+   "crew_name": "[가상] 가상크루 틈 (Fictional Crew Teum)",
+   "genres": [
+    "Experimental"
+   ],
+   "official_channels": [
+    "https://example.invalid/fictional/crew/C-003"
+   ],
+   "home_venues": [
+    "V-ITW-003"
+   ],
+   "members": [
+    "D-005",
+    "D-006"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/crew/C-003",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "C-004",
+   "crew_name": "[가상] 가상크루 물결 (Fictional Crew Mulgyeol)",
+   "genres": [
+    "Disco"
+   ],
+   "official_channels": [],
+   "home_venues": [],
+   "members": [],
+   "status": "검수 대기",
+   "source_url": "",
+   "source_grade": "",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  }
+ ],
+ "organizers": [
+  {
+   "id": "O-001",
+   "organizer_name": "[가상] 가상크루 새벽빛",
+   "organizer_type": "크루",
+   "linked_ids": [
+    "C-001"
+   ],
+   "contact_channel": "https://example.invalid/fictional/org/O-001",
+   "booking_consent": "동의",
+   "consent_ref": "파트너팀 동의 기록 (가상) #F-001",
+   "consent_scope": [
+    "정보 게시",
+    "예약대행"
+   ],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/org/O-001",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "O-002",
+   "organizer_name": "[가상] 가상클럽 베타 운영팀",
+   "organizer_type": "베뉴",
+   "linked_ids": [
+    "V-ITW-002"
+   ],
+   "contact_channel": "https://example.invalid/fictional/org/O-002",
+   "booking_consent": "없음",
+   "consent_ref": "",
+   "consent_scope": [],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/org/O-002",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  },
+  {
+   "id": "O-003",
+   "organizer_name": "[가상] 가상크루 틈",
+   "organizer_type": "크루",
+   "linked_ids": [
+    "C-003"
+   ],
+   "contact_channel": "https://example.invalid/fictional/org/O-003",
+   "booking_consent": "요청 중",
+   "consent_ref": "",
+   "consent_scope": [],
+   "status": "검수 대기",
+   "source_url": "https://example.invalid/fictional/org/O-003",
+   "source_grade": "A",
+   "checked_at": "2026-12-07",
+   "is_fictional": true,
+   "notes": "가상 데이터. 실제 업체·행사 아님",
+   "change_log": []
+  }
+ ]
+}
