@@ -1,0 +1,67 @@
+{
+ "dir": "runs/v2",
+ "runs": {
+  "run1": 25,
+  "run2": 25,
+  "run3": 25
+ },
+ "keys": 25,
+ "in_all": 25,
+ "missing": [],
+ "field_diffs": {
+  "title": 1,
+  "price": 1,
+  "tickets": 1,
+  "lineup": 2
+ },
+ "examples": [
+  {
+   "key": "2026-12-11|faust",
+   "field": "title",
+   "values": [
+    "PARISH \"The Second Ritual\"",
+    "PARISH \"The Second Ritual\"",
+    "The Second Ritual"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "price",
+   "values": [
+    "현장 01시 전 20,000 / 후 25,000",
+    "01시 전 20,000 / 후 25,000",
+    "01시 전 20,000 / 후 25,000"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "tickets",
+   "values": [
+    "",
+    "현장만",
+    "현장만"
+   ]
+  },
+  {
+   "key": "2026-12-12|teller",
+   "field": "lineup",
+   "values": [
+    "Kiki, Oho, Kibum",
+    "Kiki(?), Oho, Kibum",
+    "Kiki, Oho, Kibum"
+   ]
+  },
+  {
+   "key": "2026-12-26|undercity",
+   "field": "lineup",
+   "values": [
+    "ANNĒ (GR) B2B SERA J, KIMNA, NO/AH",
+    "ANNĒ (GR), SERA J, KIMNA, NO/AH",
+    "ANNĒ (GR) B2B SERA J, KIMNA, NO/AH"
+   ]
+  }
+ ],
+ "cells": 225,
+ "cells_same": 220,
+ "agreement": 0.978
+}

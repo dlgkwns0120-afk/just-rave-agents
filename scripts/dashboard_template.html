@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JUST RAVE 에이전트 대시보드</title>
+<style>
+:root{--bg:#111;--s1:#191919;--line:#2c2c2c;--t1:#efefef;--t2:#9c9c9c;--blue:#338ced;--good:#0aac23;--warning:#fbb315;--critical:#dc3c3d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t1);font:14px/1.5 "Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:26px;margin:0;letter-spacing:.02em}h1 span{color:var(--t2);font-weight:400;font-size:15px;margin-left:8px}
+.sub{color:var(--t2);margin:6px 0 24px}
+h2{font-size:15px;margin:0 0 4px}.cap{color:var(--t2);font-size:12px;margin:0 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:16px}
+.tile{background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:14px}
+.tl{color:var(--t2);font-size:12px}.tv{font-size:28px;font-weight:700;margin:2px 0}.ts{color:var(--t2);font-size:11px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:18px}
+.brow,.vrow{display:grid;grid-template-columns:110px 1fr 64px;align-items:center;gap:10px;margin:10px 0;position:relative}
+.vrow{grid-template-columns:110px 1fr}.vrow .vl{grid-column:2;color:var(--t2);font-size:12px;margin-top:-4px}
+.bl{color:var(--t2);font-size:12px}.bv{font-weight:700;text-align:right}
+.btrack{height:14px;border-bottom:1px solid var(--line)}.bar{height:14px;background:var(--blue);border-radius:0 4px 4px 0}
+.stack{display:flex;gap:2px;height:18px}.seg{height:18px;position:relative}.seg:last-child{border-radius:0 4px 4px 0}
+.s-good{background:var(--good)}.s-warning{background:var(--warning)}.s-critical{background:var(--critical)}
+.tip{display:none;position:absolute;left:120px;top:-46px;background:#000;border:1px solid var(--line);padding:6px 9px;border-radius:6px;font-size:12px;z-index:5;white-space:nowrap;color:var(--t1)}
+.seg .tip{left:0;top:-38px}
+.brow:hover .tip,.brow:focus .tip,.seg:hover .tip,.seg:focus .tip{display:block}
+.lg{color:var(--t2);font-size:12px;margin-right:14px}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--t2);font-weight:400;font-size:12px;border-bottom:1px solid var(--line);padding:6px}
+td{border-bottom:1px solid var(--line);padding:7px 6px;vertical-align:top}.why{color:var(--t2);font-size:12px;max-width:300px}
+.pill{font-size:12px;padding:2px 8px;border-radius:99px;white-space:nowrap;border:1px solid}
+.p-good{color:var(--good);border-color:var(--good)}.p-warning{color:var(--warning);border-color:var(--warning)}.p-critical{color:var(--critical);border-color:var(--critical)}
+.notes li{margin:4px 0;color:#d6d6d6}.notes b{color:var(--t1)}
+@media(max-width:800px){.tiles{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>JUST RAVE<span>행사 판정 → 게시 적합성 검토 대시보드</span></h1>
+<p class="sub">2026-12-07 수집분 · 마지막 검토 실행: {{SRC}} · 최종 게시는 운영자가 승인</p>
+<div class="tiles">{{TILES}}</div>
+<div class="grid">
+ <div class="card"><h2>같은 입력 3회 실행 시 필드 일치율</h2><p class="cap">행사 판정 담당 버전별 · v3은 필드 3개(lineup_sub, host, entry)가 늘어 칸 수가 다름 · 막대에 마우스를 올리면 흔들린 필드</p>{{BARS}}</div>
+ <div class="card"><h2>검토 담당 판정 분포</h2><p class="cap">검토 기준을 판정 기준과 맞춘 뒤 게시 불가 2→0</p><div>{{LEGEND}}</div>{{VROWS}}</div>
+</div>
+<div class="card" style="margin-bottom:16px"><h2>무엇을 고쳤나</h2><ul class="notes">
+<li><b>v1 → v2</b> 행사명을 지어 붙이거나(“Teller 12/11”) 라인업 구분자(/ ;)가 매번 달랐음 → 표준 베뉴명, 행사명 원문 그대로·없으면 빈칸, 라인업 배열, 가격·티켓 표기 사전, confidence 기준 명시</li>
+<li><b>검토 1차</b> 판정 담당은 “Tanz bar” 라인업을 notes로 빼라고 배웠는데 검토 담당은 누락으로 봄. 입장 조건(FLINTA only)을 담을 칸이 없음 → 두 담당에 같은 필드 정의(lineup_sub, host, entry) 공유</li>
+<li><b>v3</b> 새 필드가 생기면서 Soap 행사가 실행마다 중복/변경으로 갈림(“+1 drink”가 가격에서 빠져 기존 DB와 문자열이 달라짐) → 다음 할 일: 중복·변경 판정은 LLM이 아니라 코드로(날짜+베뉴+시작시간 키, 정규화한 값 비교)</li>
+</ul></div>
+<div class="card"><h2>검수 큐 (운영자 화면)</h2><p class="cap">보류·게시 불가를 위에 둠 · 표가 이 대시보드의 원자료</p>
+<table><thead><tr><th>날짜</th><th>베뉴</th><th>행사명</th><th>DB 대비</th><th>판정 신뢰도</th><th>검토 결과</th><th>예약</th><th>사유</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
+</div></body></html>

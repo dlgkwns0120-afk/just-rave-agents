@@ -1,0 +1,124 @@
+{
+ "dir": "runs/v3",
+ "runs": {
+  "run1": 25,
+  "run2": 25,
+  "run3": 25
+ },
+ "keys": 25,
+ "in_all": 25,
+ "missing": [],
+ "field_diffs": {
+  "title": 1,
+  "host": 2,
+  "entry": 1,
+  "status": 1,
+  "price": 3,
+  "tickets": 1,
+  "lineup": 2
+ },
+ "examples": [
+  {
+   "key": "2026-12-11|faust",
+   "field": "title",
+   "values": [
+    "PARISH \"The Second Ritual\"",
+    "PARISH \"The Second Ritual\"",
+    "The Second Ritual"
+   ]
+  },
+  {
+   "key": "2026-12-11|faust",
+   "field": "host",
+   "values": [
+    "",
+    "",
+    "PARISH"
+   ]
+  },
+  {
+   "key": "2026-12-11|soap",
+   "field": "entry",
+   "values": [
+    "+ 1 drink",
+    "1 drink",
+    "1 drink"
+   ]
+  },
+  {
+   "key": "2026-12-11|soap",
+   "field": "status",
+   "values": [
+    "중복",
+    "변경",
+    "변경"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "price",
+   "values": [
+    "현장 01시 전 20,000 / 후 25,000",
+    "현장 01시 전 20,000 / 후 25,000",
+    "01시 전 20,000 / 후 25,000"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "tickets",
+   "values": [
+    "",
+    "현장",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-12|teller",
+   "field": "lineup",
+   "values": [
+    "Kiki(?), Oho, Kibum",
+    "Kiki, Oho, Kibum",
+    "Kiki(?), Oho, Kibum"
+   ]
+  },
+  {
+   "key": "2026-12-12|volnost",
+   "field": "lineup",
+   "values": [
+    "DEEKAY, CHUKIMAANDAL, OCCA",
+    "DEEKAY, CHUKIMAANDAL, OCCA",
+    "DEEKAY, CHUKIMAANDAL, OCCA [Archiv|JP]"
+   ]
+  },
+  {
+   "key": "2026-12-12|volnost",
+   "field": "host",
+   "values": [
+    "",
+    "VOLNOST",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-18|undercity",
+   "field": "price",
+   "values": [
+    "현장 15,000~30,000 / 00-07년생 20,000",
+    "15,000~30,000 현장 / 00-07년생 20,000",
+    "15,000~30,000 / 00-07년생 20,000"
+   ]
+  },
+  {
+   "key": "2026-12-26|undercity",
+   "field": "price",
+   "values": [
+    "예매 23,000 / early 28,000 / GA 33,000 / 현장 38,000",
+    "예매 23,000 / 얼리 28,000 / GA 33,000 / 현장 38,000",
+    "예매 23,000 / early 28,000 / GA 33,000 / 현장 38,000"
+   ]
+  }
+ ],
+ "cells": 300,
+ "cells_same": 289,
+ "agreement": 0.963
+}

@@ -1,0 +1,573 @@
+[
+ {
+  "key": "2026-12-10|MODECi|",
+  "title": "",
+  "verdict": "보류",
+  "booking": false,
+  "fields": {
+   "date": "unclear",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [
+   {
+    "field": "date",
+    "draft": "2026-12-10",
+    "source": "12/10 Thu(포스터 \"12/10 Thu\" 추정)",
+    "reason": "원문 자체가 날짜를 추정으로 표기"
+   }
+  ],
+  "judge_confidence": "low"
+ },
+ {
+  "key": "2026-12-11|Cakeshop|",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-11|Faust|23:00",
+  "title": "PARISH \"The Second Ritual\"",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-11|MODECi|",
+  "title": "",
+  "verdict": "보류",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "low"
+ },
+ {
+  "key": "2026-12-11|Soap|22:00",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": true,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-11|Teller|",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-11|UNDERCITY|",
+  "title": "GIGI'S Hot Holiday",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-12|Faust|23:00",
+  "title": "FAUST INVITES DINA",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-12|Kockiri|",
+  "title": "",
+  "verdict": "보류",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "low"
+ },
+ {
+  "key": "2026-12-12|Teller|",
+  "title": "",
+  "verdict": "보류",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "unclear",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [
+   {
+    "field": "lineup",
+    "draft": "Kiki(?)",
+    "source": "12/12 Sat Kiki(?), Oho, Kibum",
+    "reason": "원문에서 Kiki 표기에 ? 붙음"
+   }
+  ],
+  "judge_confidence": "low"
+ },
+ {
+  "key": "2026-12-12|Volnost|23:00",
+  "title": "歡樂(환락) with OCCA",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-18|MODECi|",
+  "title": "TOKYØHUM Asia Tour",
+  "verdict": "보류",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "low"
+ },
+ {
+  "key": "2026-12-18|Teller|",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-18|UNDERCITY|22:00",
+  "title": "MIND SHOCK #002 Chaos Energy",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-19|Teller|",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-24|Faust|23:00",
+  "title": "Blackberry",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-24|Teller|",
+  "title": "Clumsy",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-25|Teller|",
+  "title": "Connection",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-25|UNDERCITY|",
+  "title": "CORE #012",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-26|Teller|",
+  "title": "antidote.",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-26|UNDERCITY|21:00",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": true,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "high"
+ },
+ {
+  "key": "2026-12-31|Cakeshop|21:00",
+  "title": "NYE 2027",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-31|Teller|",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ },
+ {
+  "key": "2026-12-31|UNDERCITY|",
+  "title": "New Year's Eve Party",
+  "verdict": "보류",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "unclear",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [
+   {
+    "field": "title",
+    "draft": "New Year's Eve Party",
+    "source": "12/31 Thu New Year's Eve Party (TBA)",
+    "reason": "원문에 (TBA) 표기"
+   }
+  ],
+  "judge_confidence": "low"
+ },
+ {
+  "key": "2027-01-31|UNDERCITY|",
+  "title": "",
+  "verdict": "검수 큐",
+  "booking": false,
+  "fields": {
+   "date": "pass",
+   "venue": "pass",
+   "start_time": "pass",
+   "end_time": "pass",
+   "title": "pass",
+   "lineup": "pass",
+   "lineup_sub": "pass",
+   "host": "pass",
+   "entry": "pass",
+   "price": "pass",
+   "tickets": "pass",
+   "link": "pass"
+  },
+  "fails": [],
+  "judge_confidence": "medium"
+ }
+]

@@ -1,0 +1,449 @@
+[
+ {
+  "date": "2026-12-10",
+  "venue": "MODECi",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Batu (Timedance UK)",
+   "SEOD",
+   "Mogwaa",
+   "Yetsuby"
+  ],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/modeci_seoul/p/DgmezmAzKsg/",
+  "status": "신규",
+  "confidence": "low",
+  "notes": "포스터 판독, 날짜 '12/10 Thu' 추정"
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "Cakeshop",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "PETERBLUE (Colombia)"
+  ],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/habokorea/p/DgfBpeOE_bK/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "Raw Hearts collective와 함께, habokorea 게시물 기준; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "Faust",
+  "start_time": "23:00",
+  "end_time": "",
+  "title": "PARISH \"The Second Ritual\"",
+  "lineup": [
+   "Haumea (NL)",
+   "NUSNOOM",
+   "Haeterna"
+  ],
+  "price": "24시 전 20,000 / 후 25,000",
+  "tickets": "현장만",
+  "link": "https://www.instagram.com/parish.seoul/p/DgWYtqsGZLX/",
+  "status": "중복",
+  "confidence": "high",
+  "notes": "Tanz bar: JAEHAN, Acidwork; 종료 End; 기존 DB와 date·start_time·price 동일"
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "MODECi",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Tommy Pickles",
+   "Kyuchan",
+   "Yoel",
+   "Chani",
+   "2ndfloor"
+  ],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/modeci_seoul/p/DgpECtOzxwq/",
+  "status": "신규",
+  "confidence": "low",
+  "notes": "포스터 판독"
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "Soap",
+  "start_time": "22:00",
+  "end_time": "05:00",
+  "title": "",
+  "lineup": [
+   "MOODYMANN",
+   "DJ Soulscape",
+   "Jinwook",
+   "2ndfloor",
+   "AND1"
+  ],
+  "price": "예매 40,000 / 현장 45,000 (+1 drink)",
+  "tickets": "",
+  "link": "https://www.instagram.com/soapseoul/reel/DgmskhkTCxS/",
+  "status": "중복",
+  "confidence": "high",
+  "notes": "기존 DB와 date·start_time·price 동일; 원문에 행사명 없음"
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Don Chich",
+   "Lyumin",
+   "Young Sun"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-11",
+  "venue": "UNDERCITY",
+  "start_time": "",
+  "end_time": "",
+  "title": "GIGI'S Hot Holiday",
+  "lineup": [],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/undercity_culture/p/DgZ3RWDiS10/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "Forest Creek, w/ afterparty; 12월 캘린더 요약"
+ },
+ {
+  "date": "2026-12-12",
+  "venue": "Faust",
+  "start_time": "23:00",
+  "end_time": "",
+  "title": "FAUST INVITES DINA",
+  "lineup": [
+   "MARS PARCK",
+   "DINA",
+   "STANN LUMO"
+  ],
+  "price": "01시 전 20,000 / 후 25,000",
+  "tickets": "현장만",
+  "link": "https://www.instagram.com/faustseoul/p/Dgmv5Szo9N4/",
+  "status": "변경",
+  "confidence": "high",
+  "notes": "price: 01시 전 15,000 / 후 20,000 → 01시 전 20,000 / 후 25,000; DINA (Berlin); Tanz: GPG, Jino; 종료 End"
+ },
+ {
+  "date": "2026-12-12",
+  "venue": "Kockiri",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "UU",
+   "Oviduct"
+  ],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/kockiri_official/p/Dgo8G4aiYA1/",
+  "status": "신규",
+  "confidence": "low",
+  "notes": "포스터 판독; UU는 @uu1975yk; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-12",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Kiki(?)",
+   "Oho",
+   "Kibum"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "low",
+  "notes": "12월 캘린더 요약; Kiki는 원문에 (?) 표기"
+ },
+ {
+  "date": "2026-12-12",
+  "venue": "Volnost",
+  "start_time": "23:00",
+  "end_time": "06:00",
+  "title": "歡樂(환락) with OCCA",
+  "lineup": [
+   "DEEKAY",
+   "CHUKIMAANDAL",
+   "OCCA",
+   "COMAROBOT"
+  ],
+  "price": "25,000",
+  "tickets": "",
+  "link": "https://www.instagram.com/volnostseoul/p/Dgew33egfmd/",
+  "status": "중복",
+  "confidence": "high",
+  "notes": "VOLNOST presents; OCCA [Archiv|JP]; COMAROBOT는 2F; 기존 DB와 date·start_time·price 동일"
+ },
+ {
+  "date": "2026-12-18",
+  "venue": "MODECi",
+  "start_time": "",
+  "end_time": "",
+  "title": "TOKYØHUM Asia Tour",
+  "lineup": [
+   "DJ KRUSH",
+   "DJ Soulscape",
+   "Avantgarde Vak",
+   "DEE8",
+   "ISAAC",
+   "2ndfloor",
+   "SEOD"
+  ],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/djkrushofficial/p/DgkKZtkET6c/",
+  "status": "신규",
+  "confidence": "low",
+  "notes": "포스터 판독"
+ },
+ {
+  "date": "2026-12-18",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Young Sun",
+   "Yoel",
+   "Mihak"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-18",
+  "venue": "UNDERCITY",
+  "start_time": "22:00",
+  "end_time": "05:00",
+  "title": "MIND SHOCK #002 Chaos Energy",
+  "lineup": [
+   "CYC",
+   "Mahbo",
+   "YK",
+   "Songmancare",
+   "Masture",
+   "JAMEST",
+   "KANCIIO",
+   "PAOLO"
+  ],
+  "price": "15,000~30,000 (현장) / 00-07년생 20,000",
+  "tickets": "Undercity web / Naver Smartstore / RA",
+  "link": "https://www.instagram.com/undercity_culture/p/DgUSvhWn12Q/",
+  "status": "신규",
+  "confidence": "high",
+  "notes": "STRUGGLE presents; techno x psytrance; 라인업 원문에 '등'"
+ },
+ {
+  "date": "2026-12-19",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Luisa",
+   "Kibum",
+   "Krijka"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-24",
+  "venue": "Faust",
+  "start_time": "23:00",
+  "end_time": "05:00",
+  "title": "Blackberry by Lazberry",
+  "lineup": [
+   "NUSNOOM",
+   "DJ SIN",
+   "MARS PARCK"
+  ],
+  "price": "15,000",
+  "tickets": "",
+  "link": "https://www.instagram.com/lazberry.official/reel/DgeSeufCmuN/",
+  "status": "신규",
+  "confidence": "high",
+  "notes": "FLINTA only, all-black; Tanz: HANSY, ARAN"
+ },
+ {
+  "date": "2026-12-24",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "Clumsy",
+  "lineup": [
+   "Nomal",
+   "Kibum x Jongho",
+   "Oho x Krijka"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-25",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "Connection",
+  "lineup": [
+   "Yama",
+   "Mihak"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-25",
+  "venue": "UNDERCITY",
+  "start_time": "",
+  "end_time": "",
+  "title": "CORE #012",
+  "lineup": [],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/undercity_culture/p/DgZ3RWDiS10/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·라인업·가격 없음"
+ },
+ {
+  "date": "2026-12-26",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "antidote.",
+  "lineup": [
+   "Youandewan",
+   "Dakim",
+   "Lyumin"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-26",
+  "venue": "UNDERCITY",
+  "start_time": "21:00",
+  "end_time": "03:00",
+  "title": "",
+  "lineup": [
+   "ANNĒ (GR)",
+   "SERA J",
+   "KIMNA",
+   "NO/AH"
+  ],
+  "price": "예매 23,000 / early 28,000 / GA 33,000 / 현장 38,000",
+  "tickets": "",
+  "link": "https://www.instagram.com/undercity_culture/p/DfrHnZ7mT8Z/",
+  "status": "변경",
+  "confidence": "high",
+  "notes": "price: 23,000~38,000 → 예매 23,000 / early 28,000 / GA 33,000 / 현장 38,000; ANNĒ B2B SERA J; 원문에 행사명 없음"
+ },
+ {
+  "date": "2026-12-31",
+  "venue": "Cakeshop",
+  "start_time": "21:00",
+  "end_time": "",
+  "title": "NYE 2027",
+  "lineup": [],
+  "price": "",
+  "tickets": "바이오 링크",
+  "link": "https://www.instagram.com/cakeshopseoul/reel/Dgm03tUz3Qo/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "building takeover (basement, 2F ex-Contra, 3F, rooftop), blind ticket, 종료 sunrise; 라인업·가격 없음"
+ },
+ {
+  "date": "2026-12-31",
+  "venue": "Teller",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "Aya",
+   "Dakim",
+   "Lyumin",
+   "Young Sun",
+   "Mihak",
+   "2ndfloor"
+  ],
+  "price": "",
+  "tickets": "Resident Advisor",
+  "link": "https://www.instagram.com/teller.seoul/p/DgWwewlTvtq/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "12월 캘린더 요약; 시간·가격 없음"
+ },
+ {
+  "date": "2026-12-31",
+  "venue": "UNDERCITY",
+  "start_time": "",
+  "end_time": "",
+  "title": "New Year's Eve Party",
+  "lineup": [],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/undercity_culture/p/DgZ3RWDiS10/",
+  "status": "신규",
+  "confidence": "low",
+  "notes": "원문에 (TBA) 표기; 12월 캘린더 요약"
+ },
+ {
+  "date": "2027-01-31",
+  "venue": "UNDERCITY",
+  "start_time": "",
+  "end_time": "",
+  "title": "",
+  "lineup": [
+   "BEN KLOCK"
+  ],
+  "price": "",
+  "tickets": "",
+  "link": "https://www.instagram.com/undercity_culture/p/DgfA-O6HyrD/",
+  "status": "신규",
+  "confidence": "medium",
+  "notes": "시간·가격 없음"
+ }
+]

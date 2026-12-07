@@ -1,0 +1,358 @@
+{
+ "dir": "runs/v1",
+ "runs": {
+  "run1": 25,
+  "run2": 25,
+  "run3": 25
+ },
+ "keys": 25,
+ "in_all": 25,
+ "missing": [],
+ "field_diffs": {
+  "lineup": 11,
+  "title": 10,
+  "confidence": 7,
+  "price": 3,
+  "tickets": 4,
+  "start_time": 1,
+  "end_time": 1
+ },
+ "examples": [
+  {
+   "key": "2026-12-10|modeci",
+   "field": "lineup",
+   "values": [
+    "Batu, SEOD, Mogwaa, Yetsuby",
+    "Batu (Timedance UK), SEOD, Mogwaa, Yetsuby",
+    "Batu (Timedance UK), SEOD, Mogwaa, Yetsuby"
+   ]
+  },
+  {
+   "key": "2026-12-11|cakeshop",
+   "field": "title",
+   "values": [
+    "PETERBLUE (Colombia) w/ Raw Hearts collective",
+    "PETERBLUE (Colombia) w/ Raw Hearts",
+    "PETERBLUE w/ Raw Hearts"
+   ]
+  },
+  {
+   "key": "2026-12-11|cakeshop",
+   "field": "lineup",
+   "values": [
+    "PETERBLUE, Raw Hearts collective",
+    "PETERBLUE, Raw Hearts collective",
+    "PETERBLUE (Colombia), Raw Hearts collective"
+   ]
+  },
+  {
+   "key": "2026-12-11|cakeshop",
+   "field": "confidence",
+   "values": [
+    "medium",
+    "medium",
+    "low"
+   ]
+  },
+  {
+   "key": "2026-12-11|faust",
+   "field": "lineup",
+   "values": [
+    "Haumea (NL), NUSNOOM, Haeterna / Tanz bar: JAEHAN, Acidwork",
+    "Haumea (NL), NUSNOOM, Haeterna; Tanz bar: JAEHAN, Acidwork",
+    "Haumea (NL), NUSNOOM, Haeterna; Tanz bar: JAEHAN, Acidwork"
+   ]
+  },
+  {
+   "key": "2026-12-11|faust",
+   "field": "price",
+   "values": [
+    "24시 전 20,000 / 후 25,000 (현장)",
+    "24시 전 20,000 / 후 25,000 (현장)",
+    "24시 전 20,000 / 후 25,000"
+   ]
+  },
+  {
+   "key": "2026-12-11|faust",
+   "field": "tickets",
+   "values": [
+    "",
+    "",
+    "현장 결제"
+   ]
+  },
+  {
+   "key": "2026-12-11|modeci",
+   "field": "title",
+   "values": [
+    "Modeci 12/11",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-11|modeci",
+   "field": "lineup",
+   "values": [
+    "Tommy Pickles, Kyuchan, Yoel, Chani, 2ndfloor",
+    "Tommy Pickles, Kyuchan, Yoel, Chani, 2ndfloor",
+    "Tommy Pickles, Kyuchan, Yoel, Chani; 2ndfloor"
+   ]
+  },
+  {
+   "key": "2026-12-11|soap",
+   "field": "lineup",
+   "values": [
+    "MOODYMANN, DJ Soulscape, Jinwook / 2ndfloor: AND1",
+    "MOODYMANN, DJ Soulscape, Jinwook, 2ndfloor, AND1",
+    "MOODYMANN, DJ Soulscape, Jinwook; 2ndfloor: AND1"
+   ]
+  },
+  {
+   "key": "2026-12-11|teller",
+   "field": "title",
+   "values": [
+    "Teller 12/11",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-11|teller",
+   "field": "confidence",
+   "values": [
+    "high",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "key": "2026-12-11|undercity",
+   "field": "title",
+   "values": [
+    "GIGI'S Hot Holiday (Forest Creek, w/ afterparty)",
+    "GIGI'S Hot Holiday (Forest Creek, w/ afterparty)",
+    "GIGI'S Hot Holiday"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "lineup",
+   "values": [
+    "MARS PARCK, DINA (Berlin), STANN LUMO / Tanz: GPG, Jino",
+    "MARS PARCK, DINA (Berlin), STANN LUMO; Tanz: GPG, Jino",
+    "MARS PARCK, DINA (Berlin), STANN LUMO; Tanz: GPG, Jino"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "price",
+   "values": [
+    "01시 전 20,000 / 후 25,000 (현장)",
+    "01시 전 20,000 / 후 25,000 (현장)",
+    "01시 전 20,000 / 후 25,000"
+   ]
+  },
+  {
+   "key": "2026-12-12|faust",
+   "field": "tickets",
+   "values": [
+    "",
+    "",
+    "현장 결제"
+   ]
+  },
+  {
+   "key": "2026-12-12|kockiri",
+   "field": "start_time",
+   "values": [
+    "21:00",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-12|kockiri",
+   "field": "lineup",
+   "values": [
+    "UU (@uu1975yk), Oviduct",
+    "UU (@uu1975yk), Oviduct",
+    "UU, Oviduct"
+   ]
+  },
+  {
+   "key": "2026-12-12|teller",
+   "field": "title",
+   "values": [
+    "Teller 12/12",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-12|volnost",
+   "field": "title",
+   "values": [
+    "VOLNOST presents 歡樂(환락) with OCCA",
+    "歡樂(환락) with OCCA [Archiv|JP]",
+    "歡樂 환락 with OCCA"
+   ]
+  },
+  {
+   "key": "2026-12-12|volnost",
+   "field": "lineup",
+   "values": [
+    "DEEKAY, CHUKIMAANDAL, OCCA [Archiv|JP], COMAROBOT (2F)",
+    "DEEKAY, CHUKIMAANDAL, OCCA, COMAROBOT (2F)",
+    "DEEKAY, CHUKIMAANDAL, OCCA (Archiv, JP), COMAROBOT (2F)"
+   ]
+  },
+  {
+   "key": "2026-12-18|modeci",
+   "field": "lineup",
+   "values": [
+    "DJ KRUSH, DJ Soulscape, Avantgarde Vak, DEE8, ISAAC, 2ndfloor, SEOD",
+    "DJ KRUSH, DJ Soulscape, Avantgarde Vak, DEE8, ISAAC, 2ndfloor, SEOD",
+    "DJ KRUSH, DJ Soulscape, Avantgarde Vak, DEE8, ISAAC; 2ndfloor: SEOD"
+   ]
+  },
+  {
+   "key": "2026-12-18|teller",
+   "field": "title",
+   "values": [
+    "Teller 12/18",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-18|teller",
+   "field": "confidence",
+   "values": [
+    "high",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "key": "2026-12-18|undercity",
+   "field": "title",
+   "values": [
+    "STRUGGLE presents MIND SHOCK #002 Chaos Energy (techno x psytrance)",
+    "STRUGGLE presents MIND SHOCK #002 Chaos Energy (techno x psytrance)",
+    "STRUGGLE presents MIND SHOCK #002 Chaos Energy"
+   ]
+  },
+  {
+   "key": "2026-12-18|undercity",
+   "field": "tickets",
+   "values": [
+    "Undercity web / Naver Smartstore / RA",
+    "Undercity web / Naver Smartstore / RA",
+    "Undercity 웹 / Naver Smartstore / RA"
+   ]
+  },
+  {
+   "key": "2026-12-19|teller",
+   "field": "title",
+   "values": [
+    "Teller 12/19",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-19|teller",
+   "field": "confidence",
+   "values": [
+    "high",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "key": "2026-12-24|faust",
+   "field": "lineup",
+   "values": [
+    "NUSNOOM, DJ SIN, MARS PARCK / Tanz: HANSY, ARAN",
+    "NUSNOOM, DJ SIN, MARS PARCK; Tanz: HANSY, ARAN",
+    "NUSNOOM, DJ SIN, MARS PARCK; Tanz: HANSY, ARAN"
+   ]
+  },
+  {
+   "key": "2026-12-24|teller",
+   "field": "confidence",
+   "values": [
+    "high",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "key": "2026-12-25|teller",
+   "field": "confidence",
+   "values": [
+    "high",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "key": "2026-12-26|teller",
+   "field": "confidence",
+   "values": [
+    "high",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "key": "2026-12-26|undercity",
+   "field": "price",
+   "values": [
+    "Advance 23,000 / Early 28,000 / GA 33,000 / Door 38,000",
+    "Advance 23,000 / early 28,000 / GA 33,000 / door 38,000",
+    "Advance 23,000 / Early 28,000 / GA 33,000 / 현장 38,000"
+   ]
+  },
+  {
+   "key": "2026-12-31|cakeshop",
+   "field": "end_time",
+   "values": [
+    "",
+    "sunrise",
+    "sunrise"
+   ]
+  },
+  {
+   "key": "2026-12-31|cakeshop",
+   "field": "tickets",
+   "values": [
+    "Blind ticket (link in bio)",
+    "blind ticket (link in bio)",
+    "blind ticket (link in bio)"
+   ]
+  },
+  {
+   "key": "2026-12-31|teller",
+   "field": "title",
+   "values": [
+    "Teller 12/31",
+    "",
+    ""
+   ]
+  },
+  {
+   "key": "2026-12-31|teller",
+   "field": "lineup",
+   "values": [
+    "Aya, Dakim, Lyumin, Young Sun, Mihak, 2ndfloor",
+    "Aya, Dakim, Lyumin, Young Sun, Mihak, 2ndfloor",
+    "Aya, Dakim, Lyumin, Young Sun, Mihak; 2ndfloor"
+   ]
+  }
+ ],
+ "cells": 225,
+ "cells_same": 188,
+ "agreement": 0.836
+}
