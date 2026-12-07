@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JUST RAVE 대시보드</title>
+<style>
+/* VOICE: 운영자가 아침에 보는 관제 화면, 짧고 단단하게
+   IDEA: 클럽 조명 꺼진 사무실의 팀 목록 + 큰 숫자 세 개
+   PICTURE: 왼쪽 팀 사이드바, 오른쪽 큰 숫자와 검수 큐
+   COLOUR and TYPE: 검정 바탕, 흰 글자, 파랑 한 색, 상태색은 아이콘과 함께
+   LAYOUT: 240px 사이드바 + 본문, 600px 아래에서는 사이드바가 위로 */
+:root{color-scheme:dark;--bg:#111214;--side:#0b0c0d;--s1:#1a1b1e;--line:#2b2d31;--t1:#f1f1f1;--t2:#9b9ea4;--blue:#338ced;--good:#0aac23;--warning:#fbb315;--critical:#dc3c3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--t1);font:15px/1.55 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;overflow-x:clip}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{font-weight:800;font-size:20px;letter-spacing:.04em;padding:0 8px}.brand small{display:block;color:var(--t2);font-weight:400;font-size:12px;letter-spacing:0}
+.sec{color:var(--t2);font-size:12px;margin:22px 8px 6px}
+.team{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;color:var(--t1);font:inherit;padding:9px 8px;border-radius:8px;cursor:pointer;min-height:44px}
+.team:hover{background:#1c1e21}.team[aria-current=true]{background:#22252a}
+.team:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}.d-운영{background:var(--good)}.d-대기{background:var(--warning)}.d-미구축{background:#555}
+.tn{flex:1}.tn small{display:block;color:var(--t2);font-size:12px}
+.tag{font-size:11px;color:var(--blue);border:1px solid var(--blue);border-radius:99px;padding:0 6px;white-space:nowrap}
+.agent{color:var(--t2);font-size:12px;padding:0 8px 0 26px;margin:-2px 0 4px}
+.tools{color:var(--t2);font-size:12px;padding:0 8px;margin:0;list-style:none}.tools li{margin:4px 0}
+main{padding:30px clamp(16px,3vw,40px) 60px;max-width:1180px}
+h1{font-size:30px;line-height:1.1;margin:0}.sub{color:var(--t2);margin:6px 0 22px;font-size:14px}
+h2{font-size:16px;margin:0 0 4px}.cap{color:var(--t2);font-size:12px;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:18px}
+.kl{color:var(--t2);font-size:13px}.kv{font-size:clamp(34px,4vw,48px);font-weight:800;line-height:1.1;margin:6px 0}.kv span{font-size:18px;font-weight:600;margin-left:3px}
+.kv.na{color:var(--t2);font-size:30px}.kn{color:var(--t2);font-size:12px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid .card{margin:0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--t2);font-weight:400;font-size:12px;border-bottom:1px solid var(--line);padding:7px 6px}
+td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}td.m{color:var(--t2);font-size:12px}.nw{white-space:nowrap}
+.brow{display:grid;grid-template-columns:44px minmax(0,1fr) 60px;gap:10px;align-items:center;margin:12px 0;position:relative}
+.bl{color:var(--t2);font-size:12px}.bv{text-align:right;font-weight:700}
+.track{height:14px;border-bottom:1px solid var(--line)}.bar{height:14px;background:var(--blue);border-radius:0 4px 4px 0}
+.tip{display:none;position:absolute;left:54px;top:-44px;background:#000;border:1px solid var(--line);padding:6px 9px;border-radius:6px;font-size:12px;z-index:5;white-space:nowrap}
+.brow:hover .tip,.brow:focus .tip,.seg:hover .tip,.seg:focus .tip{display:block}
+.vrow{margin:12px 0}.vstack{display:flex;gap:2px;height:18px;margin:4px 0}.seg{height:18px;position:relative}.seg:last-child{border-radius:0 4px 4px 0}.seg .tip{left:0;top:-36px}
+.s-good{background:var(--good)}.s-warning{background:var(--warning)}.s-critical{background:var(--critical)}
+.lg{color:var(--t2);font-size:12px;margin-right:12px}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.pill{font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid;white-space:nowrap}
+.p-good{color:var(--good)}.p-warning{color:var(--warning)}.p-critical{color:var(--critical)}
+pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.6;color:#d8d8d8;margin:0}
+.empty{color:var(--t2)}
+@media(max-width:800px){.kpis,.grid{grid-template-columns:1fr}}
+@media(max-width:600px){.app{grid-template-columns:1fr}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--t2)}.stack td:empty{display:none}}
+
+</style></head><body>
+<div class="app"><aside id="side"><div class="brand">JUST RAVE<small>저스트 레이브 · AX 회사</small></div></aside><main id="main"></main></div>
+<script>
+{
+const D = {"collected": "2026-12-07", "lastRun": "2026-12-07-11", "runs": 11, "kpi": [{"label": "게시 후보 행사 수", "value": "19", "unit": "건", "note": "오늘 수집 25건 중 검수 큐. 대표 승인 전이라 실제 게시는 0건"}, {"label": "전날까지 게시 비율", "value": "76", "unit": "%", "note": "승인하면 이 비율로 게시됨. 실제 게시 기준은 미측정"}, {"label": "예약 전환율", "value": "미측정", "unit": "", "note": "사이트 공개 전. 동의 행사 2건에 예약 버튼만 있음"}], "teams": [{"id": "hq", "name": "★총괄", "state": "운영", "out": "일 배분, handoff 모음", "agents": ["메인 세션"], "samples": "-", "verdict": "-", "rejects": "-", "decide": "매일 검수 큐 승인", "handoff": ""}, {"id": "event", "name": "행사등록팀", "today": true, "state": "운영", "out": "검수 큐에 올릴 행사 초안", "agents": ["event-judge", "publish-critic"], "samples": "원문 1건(행사 25건) · 11회차", "verdict": "검수 큐 19 · 보류 6 · 게시 불가 0", "rejects": "2", "decide": "보류 6건 포스터 직접 확인할지, Soap 12/11 중복·변경", "handoff": "# handoff · 행사등록팀 (2026-12-07)\n\n## 결과\n- 원문: 8개 베뉴 인스타 메모, 행사 25건 판정 (`runs/2026-12-07-11/event_draft.json`)\n- 검토: 검수 큐 19 · 보류 6 · 게시 불가 0 (`runs/2026-12-07-11/검토.json`)\n- 예약 버튼 대상 2건 (Soap 12/11, UNDERCITY 12/26: 동의 목록에 있음)\n\n## 판정\n- 보류 6건은 모두 원문이 불확실: MODECi 포스터 판독 3, Kockiri 포스터 1, Teller \"Kiki(?)\" 1, UNDERCITY NYE \"(TBA)\" 1\n- 같은 입력 3회 실행 일치율 96.3% (v3)\n\n## 사람이 정할 것\n- 검수 큐 19건 승인 (사이트 게시)\n- 보류 6건: 포스터를 직접 보고 날짜·라인업 확인할지, 다음 수집까지 둘지\n- Soap 12/11이 중복인지 변경인지 (실행마다 갈림, decisions.md 참고)\n"}, {"id": "content", "name": "콘텐츠팀", "state": "대기", "out": "한·영 소개문", "agents": ["copy-writer"], "samples": "미측정", "verdict": "미측정", "rejects": "미측정", "decide": "행사등록 안정 후 가동할지", "handoff": "# handoff · 콘텐츠팀\n\n미완료. copy-writer 지시문만 있음. 행사등록팀 검수 큐 19건이 입력이 될 예정.\n"}, {"id": "partner", "name": "파트너팀", "state": "미구축", "out": "주최자 예약대행 DM 초안", "agents": [], "samples": "미측정", "verdict": "미측정", "rejects": "미측정", "decide": "어느 주최자에게 먼저 연락할지", "handoff": "# handoff · 파트너팀\n\n미구축. 주최자 예약대행 제안 DM 초안을 만들 팀. DM 발송은 대표가 직접.\n"}], "tools": ["매일 09:24 인스타 수집 (예약 작업)", "사이트 데이터 빌드 build_data.py", "중복·변경 판정 (코드로 옮길 예정)", "compare_runs.py · build_dashboard.py"], "vers": [{"v": "v1", "agree": 0.836, "same": 188, "cells": 225, "runs": ["2026-12-07-1", "2026-12-07-2", "2026-12-07-3"], "diffs": [["lineup", 11], ["title", 10], ["confidence", 7], ["tickets", 4], ["price", 3], ["start_time", 1], ["end_time", 1]]}, {"v": "v2", "agree": 0.978, "same": 220, "cells": 225, "runs": ["2026-12-07-4", "2026-12-07-5", "2026-12-07-6"], "diffs": [["lineup", 2], ["title", 1], ["price", 1], ["tickets", 1]]}, {"v": "v3", "agree": 0.963, "same": 289, "cells": 300, "runs": ["2026-12-07-7", "2026-12-07-8", "2026-12-07-9"], "diffs": [["price", 3], ["host", 2], ["lineup", 2], ["title", 1], ["entry", 1], ["status", 1], ["tickets", 1]]}], "loops": [{"run": "2026-12-07-10", "queue": 13, "hold": 10, "block": 2, "total": 25}, {"run": "2026-12-07-11", "queue": 19, "hold": 6, "block": 0, "total": 25}], "queue": [{"date": "2026-12-10", "venue": "MODECi", "title": "", "status": "신규", "conf": "low", "verdict": "보류", "booking": false, "why": "date: 원문 자체가 날짜를 추정으로 표기"}, {"date": "2026-12-11", "venue": "MODECi", "title": "", "status": "신규", "conf": "low", "verdict": "보류", "booking": false, "why": ""}, {"date": "2026-12-12", "venue": "Kockiri", "title": "", "status": "신규", "conf": "low", "verdict": "보류", "booking": false, "why": ""}, {"date": "2026-12-12", "venue": "Teller", "title": "", "status": "신규", "conf": "low", "verdict": "보류", "booking": false, "why": "lineup: 원문에서 Kiki 표기에 ? 붙음"}, {"date": "2026-12-18", "venue": "MODECi", "title": "TOKYØHUM Asia Tour", "status": "신규", "conf": "low", "verdict": "보류", "booking": false, "why": ""}, {"date": "2026-12-31", "venue": "UNDERCITY", "title": "New Year's Eve Party", "status": "신규", "conf": "low", "verdict": "보류", "booking": false, "why": "title: 원문에 (TBA) 표기"}, {"date": "2026-12-11", "venue": "Cakeshop", "title": "", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-11", "venue": "Faust", "title": "PARISH \"The Second Ritual\"", "status": "중복", "conf": "high", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-11", "venue": "Soap", "title": "", "status": "중복", "conf": "high", "verdict": "검수 큐", "booking": true, "why": ""}, {"date": "2026-12-11", "venue": "Teller", "title": "", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-11", "venue": "UNDERCITY", "title": "GIGI'S Hot Holiday", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-12", "venue": "Faust", "title": "FAUST INVITES DINA", "status": "변경", "conf": "high", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-12", "venue": "Volnost", "title": "歡樂(환락) with OCCA", "status": "중복", "conf": "high", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-18", "venue": "Teller", "title": "", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-18", "venue": "UNDERCITY", "title": "MIND SHOCK #002 Chaos Energy", "status": "신규", "conf": "high", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-19", "venue": "Teller", "title": "", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-24", "venue": "Faust", "title": "Blackberry", "status": "신규", "conf": "high", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-24", "venue": "Teller", "title": "Clumsy", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-25", "venue": "Teller", "title": "Connection", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-25", "venue": "UNDERCITY", "title": "CORE #012", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-26", "venue": "Teller", "title": "antidote.", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-26", "venue": "UNDERCITY", "title": "", "status": "변경", "conf": "high", "verdict": "검수 큐", "booking": true, "why": ""}, {"date": "2026-12-31", "venue": "Cakeshop", "title": "NYE 2027", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2026-12-31", "venue": "Teller", "title": "", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}, {"date": "2027-01-31", "venue": "UNDERCITY", "title": "", "status": "신규", "conf": "medium", "verdict": "검수 큐", "booking": false, "why": ""}]};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ST = {'검수 큐':['good','✓'],'보류':['warning','!'],'게시 불가':['critical','✕']};
+const side = document.getElementById('side'), main = document.getElementById('main');
+side.insertAdjacentHTML('beforeend', '<div class="sec">팀</div>' + D.teams.map(t => `
+  <button class="team" data-id="${t.id}"><i class="dot d-${esc(t.state)}"></i><span class="tn">${esc(t.name)}<small>${esc(t.state)} · ${esc(t.out)}</small></span>${t.today ? '<span class="tag">오늘 만든 팀</span>' : ''}</button>
+  ${t.agents.map(a => `<div class="agent">└ ${esc(a)}</div>`).join('')}`).join('')
+  + '<div class="sec">도구 (팀 아님)</div><ul class="tools">' + D.tools.map(x => `<li>${esc(x)}</li>`).join('') + '</ul>');
+
+const kpis = () => '<div class="kpis">' + D.kpi.map(k => `<div class="kpi"><div class="kl">${esc(k.label)}</div>
+  <div class="kv ${k.unit ? '' : 'na'}">${esc(k.value)}${k.unit ? `<span>${esc(k.unit)}</span>` : ''}</div><div class="kn">${esc(k.note)}</div></div>`).join('') + '</div>';
+
+const teamTable = () => `<div class="card"><h2>팀별 상태</h2><p class="cap">handoff/ 파일 기준 · 안 잰 값은 미측정</p><div class="scroll"><table class="stack">
+  <thead><tr><th>팀</th><th>올린 샘플</th><th>판정</th><th>반려 횟수</th><th>내가 결정할 것</th></tr></thead><tbody>
+  ${D.teams.filter(t => t.id !== 'hq').map(t => `<tr><td class="nw">${esc(t.name)}</td><td>${esc(t.samples)}</td><td>${esc(t.verdict)}</td><td>${esc(t.rejects)}</td><td>${esc(t.decide)}</td></tr>`).join('')}
+  </tbody></table></div></div>`;
+
+const charts = () => {
+  const bars = D.vers.map(v => `<div class="brow" tabindex="0"><div class="bl">${esc(v.v)}</div><div class="track"><div class="bar" style="width:${(v.agree*100).toFixed(1)}%"></div></div><div class="bv">${(v.agree*100).toFixed(1)}%</div>
+    <div class="tip"><b>${esc(v.v)}</b> · ${esc(v.runs.join(', '))} · 일치 ${v.same}/${v.cells}칸<br>흔들린 필드: ${esc(v.diffs.map(d => d[0]+' '+d[1]).join(', ') || '없음')}</div></div>`).join('');
+  const lg = ['검수 큐','보류','게시 불가'].map(k => `<span class="lg"><i class="sw s-${ST[k][0]}"></i>${ST[k][1]} ${k}</span>`).join('');
+  const loops = D.loops.map(l => { const seg = [['검수 큐',l.queue],['보류',l.hold],['게시 불가',l.block]].filter(x => x[1]);
+    return `<div class="vrow"><div class="bl">${esc(l.run)}</div><div class="vstack">${seg.map(([k,n]) => `<div class="seg s-${ST[k][0]}" tabindex="0" style="width:${n/l.total*100}%"><div class="tip">${k} ${n}건</div></div>`).join('')}</div>
+    <div class="bl">✓ 검수 큐 ${l.queue} · ! 보류 ${l.hold} · ✕ 게시 불가 ${l.block}</div></div>`; }).join('');
+  return `<div class="grid" style="margin-bottom:16px"><div class="card"><h2>같은 입력 3회 실행 시 필드 일치율</h2><p class="cap">event-judge 버전별 · v3은 필드가 3개 늘어 칸 수가 다름</p>${bars}</div>
+    <div class="card"><h2>판정 → 검토 한 바퀴</h2><p class="cap">두 담당의 필드 기준을 맞춘 뒤 게시 불가 2 → 0</p><div>${lg}</div>${loops}</div></div>`;
+};
+const queueTable = () => `<div class="card"><h2>검수 큐 (${esc(D.lastRun)})</h2><p class="cap">보류·게시 불가를 위에 둠 · 최종 게시는 대표가 승인</p><div class="scroll"><table class="stack">
+  <thead><tr><th>날짜</th><th>베뉴</th><th>행사명</th><th>DB 대비</th><th>신뢰도</th><th>검토</th><th>예약</th><th>사유</th></tr></thead><tbody>
+  ${D.queue.map(q => `<tr><td class="nw">${esc(q.date)}</td><td>${esc(q.venue)}</td><td>${esc(q.title || '(원문에 행사명 없음)')}</td><td>${esc(q.status)}</td><td>${esc(q.conf)}</td>
+   <td><span class="pill p-${ST[q.verdict][0]}">${ST[q.verdict][1]} ${esc(q.verdict)}</span></td><td>${q.booking ? '예약 가능' : ''}</td><td class="m">${esc(q.why)}</td></tr>`).join('')}
+  </tbody></table></div></div>`;
+const handoff = t => `<div class="card"><h2>handoff/${esc(t.name.replace('★',''))}.md</h2>${t.handoff ? `<pre>${esc(t.handoff)}</pre>` : '<p class="empty">파일 없음 · 미완료</p>'}</div>`;
+
+const views = {
+  hq: t => `<h1>오늘의 JUST RAVE</h1><p class="sub">${esc(D.collected)} 수집분 · 회차 ${D.runs}개 · 마지막 회차 ${esc(D.lastRun)}</p>${kpis()}${teamTable()}${charts()}`,
+  event: t => `<h1>행사등록팀</h1><p class="sub">${esc(t.out)} · ${esc(t.agents.join(' → '))} · 오늘 만든 팀</p>${charts()}${handoff(t)}${queueTable()}`,
+};
+const other = t => `<h1>${esc(t.name)}</h1><p class="sub">${esc(t.state)} · ${esc(t.out)}${t.agents.length ? ' · ' + esc(t.agents.join(', ')) : ''}</p>
+  <div class="kpis">${['올린 샘플','판정','반려 횟수'].map((l,i) => `<div class="kpi"><div class="kl">${l}</div><div class="kv na">${esc([t.samples,t.verdict,t.rejects][i])}</div></div>`).join('')}</div>
+  <div class="card"><h2>내가 결정할 것</h2><p>${esc(t.decide)}</p></div>${handoff(t)}`;
+const ids = D.teams.map(t => t.id);
+function show(){ const id = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'hq'; const t = D.teams.find(x => x.id === id);
+  main.innerHTML = (views[id] || other)(t);
+  document.querySelectorAll('.team').forEach(b => b.setAttribute('aria-current', b.dataset.id === id));
+  new MutationObserver(()=>{}).disconnect();
+  for (const c of document.querySelectorAll('.stack td')) { let i = 0, p = c; while (p = p.previousElementSibling) i++; c.dataset.l = c.closest('table').rows[0].cells[i]?.textContent || ''; } }
+side.addEventListener('click', e => { const b = e.target.closest('.team'); if (b) { location.hash = b.dataset.id === 'hq' ? '' : b.dataset.id; show(); window.scrollTo(0,0);} });
+window.addEventListener('hashchange', show); show();
+}
+</script></body></html>
