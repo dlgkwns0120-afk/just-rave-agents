@@ -1,0 +1,15 @@
+{
+ "_설명": "예약대행에 동의한 행사. \"날짜|베뉴|행사명\". demo=true면 화면에 예시로 표시",
+ "events": [
+  {
+   "key": "2026-12-11|Soap|MOODYMANN at Soap",
+   "demo": true,
+   "deposit": 40000
+  },
+  {
+   "key": "2026-12-26|UNDERCITY|ANNĒ B2B SERA J",
+   "demo": true,
+   "deposit": 23000
+  }
+ ]
+}
