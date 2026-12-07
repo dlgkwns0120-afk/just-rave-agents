@@ -5,7 +5,7 @@
 
 ## 화면 두 개
 - 운영자 화면 `대시보드.html`: 팀 상태, KPI 3개, 검수 큐
-- 이용자 화면 `site/`: 승인된 행사가 나가는 사이트. 미리보기 https://claude.ai/artifact/BawZPafA3HGCeD612kuaoW (비공개)
+- 이용자 화면 `site/`: 승인된 행사가 나가는 사이트. 바로 보기 https://dlgkwns0120-afk.github.io/just-rave-agents/
 
 흐름: 인스타 원문 → 행사등록팀(판정 → 검토) → 대표 승인 → `site/data/events.json` → 사이트. 자세한 건 `site/README.md`.
 

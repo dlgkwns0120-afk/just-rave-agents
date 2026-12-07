@@ -1,7 +1,7 @@
 # site · JUST RAVE 프로토타입 사이트
 
 이용자가 보는 화면: 한·영 행사 목록, 지도(베뉴 위치), 행사 상세, 예약 버튼 자리.
-- 미리보기(비공개, 소유자만 열림): https://claude.ai/artifact/BawZPafA3HGCeD612kuaoW
+- 바로 보기: https://dlgkwns0120-afk.github.io/just-rave-agents/ (main에 site/ 변경이 올라가면 .github/workflows/pages.yml이 자동 배포)
 - 로컬에서 보기: 이 폴더에서 `python3 -m http.server 8000` 후 http://localhost:8000 (index.html이 data/*.json을 fetch하므로 파일을 바로 열면 안 뜸)
 
 ## 파일
@@ -23,4 +23,4 @@
 지금은 "승인 → 엑셀 반영"을 사람이 한다. 다음 단계는 검토.json의 승인 행사를 events.json으로 바로 바꾸는 스크립트(도구)다. 판단이 필요 없는 일이라 에이전트가 아니라 코드로 둔다.
 
 ## 공개
-저장소가 비공개라 GitHub Pages는 켜지 않았다. 저장소를 공개로 바꾼 뒤 Pages로 띄우려면, Pages는 루트나 `/docs` 폴더만 고를 수 있으므로 GitHub Actions로 `site/` 폴더를 배포하도록 설정한다. 공개 전환과 배포는 대표가 내용을 확인한 뒤 직접 한다.
+저장소는 공개, GitHub Pages 소스는 GitHub Actions. 배포 워크플로: `.github/workflows/pages.yml`.
