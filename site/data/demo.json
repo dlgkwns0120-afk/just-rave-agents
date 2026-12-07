@@ -1,0 +1,12 @@
+{
+ "_설명": "예약 흐름 시연용 가상 베뉴·행사. 실제 업체가 아니다. build_data.py가 실제 데이터 뒤에 붙인다.",
+ "venues": [
+  {"id": "DEMO", "en": "[Demo] Just Rave Room", "ko": "[가상] 저스트 레이브 룸", "full": "[가상] 저스트 레이브 룸 (시연용, 실제 업체 아님)",
+   "areaKo": "이태원", "areaEn": "Itaewon", "genre": "House (가상)", "ig": "", "igStatus": "가상", "addr": "시연용 가상 장소", "lat": 37.5322, "lng": 126.9930}
+ ],
+ "events": [
+  {"start": "2026-12-19", "end": "2026-12-19", "time": "22:00-04:00", "venue": "DEMO", "title": "[가상] JUST RAVE 데모 나이트",
+   "lineup": "[가상] DJ A, DJ B", "price": "예매 20,000 / 현장 25,000", "tickets": "JUST RAVE 예약 (시연)", "link": "",
+   "note": "예약 흐름 시연용 가상 행사. 실제 행사·업체 아님", "collected": "2026-12-07"}
+ ]
+}

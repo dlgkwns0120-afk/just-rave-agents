@@ -2,6 +2,7 @@
 사용: python3 build_data.py   (엑셀을 고친 뒤 실행하고 사이트를 다시 게시)
 - 베뉴 좌표/한영 이름은 아래 VENUE_META에서 관리 (좌표는 대략값)
 - 예약대행 동의 행사는 data/consent.json 에 "날짜|베뉴|행사명" 형식으로 추가
+- data/demo.json 의 가상 베뉴·행사(시연용)를 실제 데이터 뒤에 붙인다
 """
 import json, os, re, openpyxl, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,12 +68,11 @@ for r in list(wb['Events'].iter_rows(values_only=True))[1:]:
         'price': clean(r[6]), 'tickets': clean(r[7]), 'link': clean(r[8]),
         'note': clean(r[9]), 'collected': clean(r[10])})
 
+dp = os.path.join(HERE, 'data', 'demo.json')
+if os.path.exists(dp):
+    demo = json.load(open(dp))
+    venues += demo.get('venues', []); events += demo.get('events', [])
+
 json.dump(venues, open(os.path.join(HERE, 'data', 'venues.json'), 'w'), ensure_ascii=False, indent=0)
 json.dump(events, open(os.path.join(HERE, 'data', 'events.json'), 'w'), ensure_ascii=False, indent=0)
-cp = os.path.join(HERE, 'data', 'consent.json')
-if not os.path.exists(cp):
-    json.dump({'_설명': '예약대행에 동의한 행사. "날짜|베뉴|행사명". demo=true면 화면에 예시로 표시',
-               'events': [{'key': '2026-12-11|Soap|MOODYMANN at Soap', 'demo': True, 'deposit': 40000},
-                          {'key': '2026-12-26|UNDERCITY|ANNĒ B2B SERA J', 'demo': True, 'deposit': 23000}]},
-              open(cp, 'w'), ensure_ascii=False, indent=1)
-print(len(venues), 'venues,', len(events), 'events')
+print(len(venues), 'venues,', len(events), 'events (가상 포함)')

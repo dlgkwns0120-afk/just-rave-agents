@@ -1,15 +1,6 @@
 {
- "_설명": "예약대행에 동의한 행사. \"날짜|베뉴|행사명\". demo=true면 화면에 예시로 표시",
+ "_설명": "예약대행에 동의한 행사. key = \"날짜|베뉴|행사명\". 아직 실제로 동의한 주최자는 없다. 아래는 예약 흐름 시연용 가상 행사(demo.json)뿐이다.",
  "events": [
-  {
-   "key": "2026-12-11|Soap|MOODYMANN at Soap",
-   "demo": true,
-   "deposit": 40000
-  },
-  {
-   "key": "2026-12-26|UNDERCITY|ANNĒ B2B SERA J",
-   "demo": true,
-   "deposit": 23000
-  }
+  {"key": "2026-12-19|DEMO|[가상] JUST RAVE 데모 나이트", "demo": true, "deposit": 20000}
  ]
 }

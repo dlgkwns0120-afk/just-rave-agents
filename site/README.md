@@ -7,7 +7,8 @@
 ## 파일
 - `index.html` : 사이트 한 장 (지도는 그림 지도. 카카오맵은 JS 키·등록 도메인이 있어야 해서 아직 안 붙임)
 - `data/events.json`, `data/venues.json` : 사이트가 읽는 데이터
-- `data/consent.json` : 예약대행 동의 행사. 여기 있는 행사만 예약 버튼. 지금 2건은 시연용 예시(실제 동의 아님)
+- `data/consent.json` : 예약대행 동의 행사. 여기 있는 행사만 예약 버튼. 실제 동의 주최자는 아직 없고, 지금은 가상 데모 행사 1건뿐
+- `data/demo.json` : 예약 흐름 시연용 가상 베뉴·행사 ([가상] 표시)
 - `seoul_club_events.xlsx` : 2026-12-07 수집한 베뉴 20곳, 행사 26건
 - `build_data.py` : 엑셀 → data/*.json
 

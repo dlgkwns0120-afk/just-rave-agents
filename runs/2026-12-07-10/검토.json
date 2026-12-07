@@ -93,7 +93,7 @@
   "key": "2026-12-11|Soap|22:00",
   "title": "",
   "verdict": "검수 큐",
-  "booking": true,
+  "booking": false,
   "fields": {
    "date": "pass",
    "venue": "pass",
@@ -424,7 +424,7 @@
   "key": "2026-12-26|UNDERCITY|21:00",
   "title": "",
   "verdict": "검수 큐",
-  "booking": true,
+  "booking": false,
   "fields": {
    "date": "pass",
    "venue": "pass",

@@ -32,7 +32,7 @@ data = {
  'kpi': [
    {'label': '게시 후보 행사 수', 'value': str(collected['검수 큐']), 'unit': '건', 'note': f"오늘 수집 {len(queue)}건 중 검수 큐. 대표 승인 전이라 실제 게시는 0건"},
    {'label': '전날까지 게시 비율', 'value': f"{ready / len(queue) * 100:.0f}", 'unit': '%', 'note': '승인하면 이 비율로 게시됨. 실제 게시 기준은 미측정'},
-   {'label': '예약 전환율', 'value': '미측정', 'unit': '', 'note': '사이트 공개 전. 동의 행사 2건에 예약 버튼만 있음'},
+   {'label': '예약 전환율', 'value': '미측정', 'unit': '', 'note': '사이트 공개 전. 실제 동의 주최자 0곳, 예약 버튼은 가상 데모 행사 1건'},
  ],
  'teams': [
    {'id': 'hq', 'name': '★총괄', 'state': '운영', 'out': '일 배분, handoff 모음', 'agents': ['메인 세션'], 'samples': '-', 'verdict': '-', 'rejects': '-',

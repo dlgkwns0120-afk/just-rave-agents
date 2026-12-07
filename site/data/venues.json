@@ -278,5 +278,19 @@
 "addr": "",
 "lat": 37.5243,
 "lng": 127.0472
+},
+{
+"id": "DEMO",
+"en": "[Demo] Just Rave Room",
+"ko": "[가상] 저스트 레이브 룸",
+"full": "[가상] 저스트 레이브 룸 (시연용, 실제 업체 아님)",
+"areaKo": "이태원",
+"areaEn": "Itaewon",
+"genre": "House (가상)",
+"ig": "",
+"igStatus": "가상",
+"addr": "시연용 가상 장소",
+"lat": 37.5322,
+"lng": 126.993
 }
 ]
