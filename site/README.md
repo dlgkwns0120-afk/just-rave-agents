@@ -1,7 +1,7 @@
 # site · JUST RAVE 프로토타입 사이트
 
 이용자가 보는 화면: 한·영 행사 목록, 지도(베뉴 위치), 행사 상세, 예약 버튼 자리.
-- 바로 보기: https://dlgkwns0120-afk.github.io/just-rave-agents/ (main에 site/ 변경이 올라가면 .github/workflows/pages.yml이 자동 배포)
+- 바로 보기: https://dlgkwns0120-afk.github.io/just-rave-agents/ (`gh-pages` 브랜치에서 배포)
 - 로컬에서 보기: 이 폴더에서 `python3 -m http.server 8000` 후 http://localhost:8000 (index.html이 data/*.json을 fetch하므로 파일을 바로 열면 안 뜸)
 
 ## 파일
@@ -23,4 +23,5 @@
 지금은 "승인 → 엑셀 반영"을 사람이 한다. 다음 단계는 검토.json의 승인 행사를 events.json으로 바로 바꾸는 스크립트(도구)다. 판단이 필요 없는 일이라 에이전트가 아니라 코드로 둔다.
 
 ## 공개
-저장소는 공개, GitHub Pages 소스는 GitHub Actions. 배포 워크플로: `.github/workflows/pages.yml`.
+저장소는 공개. GitHub Pages는 `gh-pages` 브랜치 루트에서 배포한다. site/를 고친 뒤에는 site/ 내용을 gh-pages 브랜치에 복사해 올려야 사이트에 반영된다.
+(GitHub Actions 배포는 deploy 단계가 "artifact metadata" 오류로 계속 실패해서 브랜치 배포로 바꿨다.)
